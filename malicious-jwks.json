@@ -1,0 +1,8 @@
+{
+    "keys": [{
+        "kid": "key-1",
+        "kty": "RSA",
+        "alg": "HS256",
+        "use": "sig"
+    }]
+}
